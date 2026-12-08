@@ -2,7 +2,7 @@
 
 # Hi, I'm MD Moinuddin 👋
 
-### Software Engineer · DevOps Engineer
+### Software Engineer · DevOps
 
 **Cloud · Kubernetes · AWS · Automation**
 
@@ -10,7 +10,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-moinuddin62044)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:md.59.moinuddin@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-rouge-nine-96.vercel.app)
 
 </div>
 
@@ -20,14 +19,14 @@
 
 - 🔭 **Currently:** Working as a **Software Engineer** at **LTIMindtree (LTM)**, joined December 2026
 - 🕘 **Previously:** DevOps Engineer at **Keen and Able Computers Pvt. Ltd.** (Dec 2023 – Dec 2026)
-- 🧮 **Experience:** 3+ years across the software delivery lifecycle
+- 🧮 **Experience:** 3 years across the software delivery lifecycle
 - 🏛️ **Domain:** Large-scale government platforms for the **National Informatics Centre (NIC)**
 - 📍 **Based in:** Noida, Uttar Pradesh, India
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (CGPA 9.07/10)
 
 ## 👨‍💻 About Me
 
-I'm a Software Engineer with **3+ years of experience** across development, cloud and automation. I have built applications and operated Kubernetes (EKS) and containerized microservices on AWS for high-traffic government platforms, including the **UPSC Digital Platform** and the **E-Hospital Platform**. My work spans development and operations, with a focus on CI/CD, automation, observability and security, so that systems stay fast, stable and easy to ship to.
+I'm a Software Engineer with **3 years of experience** across development, cloud and automation. I have built applications and operated Kubernetes (EKS) and containerized microservices on AWS for high-traffic government platforms, including the **UPSC Digital Platform** and the **E-Hospital Platform**. My work spans development and operations, with a focus on CI/CD, automation, observability and security, so that systems stay fast, stable and easy to ship to.
 
 I recently started a new chapter at **LTIMindtree (LTM)**, where I'm working as a Software Engineer, applying my cloud and automation background to build reliable, scalable and secure systems. I enjoy bridging development and operations, and I have mentored junior engineers on Kubernetes operations and CI/CD workflows.
 
@@ -193,7 +192,6 @@ I recently started a new chapter at **LTIMindtree (LTM)**, where I'm working as 
 I'm always open to conversations about software engineering, DevOps, Kubernetes, cloud automation and platform engineering.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/md-moinuddin62044)
-- 🌐 [Portfolio](https://portfolio-rouge-nine-96.vercel.app)
 - 📧 [md.59.moinuddin@gmail.com](mailto:md.59.moinuddin@gmail.com)
 
 ---
@@ -203,4 +201,3 @@ I'm always open to conversations about software engineering, DevOps, Kubernetes,
 ⭐ *Thanks for stopping by!*
 
 </div>
-````
