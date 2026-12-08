@@ -204,10 +204,3 @@ I'm always open to conversations about software engineering, DevOps, Kubernetes,
 
 </div>
 ````
-````
-
-A few things to note:
-- **Header tagline:** I left `Software Engineer · DevOps Engineer` unchanged because it was your original line. If you want only your current title there, change it to `### Software Engineer`.
-- **Not from your CV:** Java, Angular, C, Rancher, Gitea, GitHub Actions and the in-progress certifications (AWS SAA, CKA) came from your earlier README. Keep only what you can speak about confidently in an interview.
-- **Privacy:** Your phone number is left out on purpose, since a public profile is not a safe place for it.
-- **No LTM achievements yet:** I added none, since you only just joined. You can add them once you have real results.
